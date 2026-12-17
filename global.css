@@ -1052,6 +1052,17 @@ button.ctx-item { display: block; box-sizing: border-box; width: 100%; border: 0
 .reference-group { --adw-sticky-bg: var(--bg-secondary); }
 .embed-block { --adw-sticky-bg: var(--tine-embed-bg, var(--bg-secondary)); }
 
+/* All pages: Tine sizes its list as the window less 240px, which leaves the page
+   a little taller than its pane (and much taller in a split), so the page and
+   the list both scrolled. The list fills the pane instead; Tine re-measures it
+   on resize, so it still draws the right rows. */
+.main-content:has(> .main-content-inner > .all-pages) { overflow-y: hidden; }
+.main-content:has(> .main-content-inner > .all-pages)::after { display: none; }
+.main-content-inner:has(> .all-pages) { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
+.all-pages:has(> .all-pages-table > .all-pages-scroll) { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
+.all-pages > .all-pages-table:has(> .all-pages-scroll) { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
+.all-pages-table > .all-pages-scroll { flex: 1 1 auto; height: auto; min-height: 160px; }
+
 /* Strength, as in GNOME's apps (measured in Files): toolbar and dialog buttons in
    the full text colour; icons beside a label, and the controls on a page, at 70%;
    disclosure arrows dimmed like their headings. Tine paints most of them in its
