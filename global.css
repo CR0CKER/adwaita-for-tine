@@ -65,10 +65,10 @@ html[data-theme="light"] {
 /* Sidebars meet the content with a dark shade, not a light line; the content-side
    headerbar is flat, the view's own colour with no bottom line (Files, Contacts). */
 .left-sidebar { background: var(--adw-sidebar-bg); border-right-color: var(--adw-sidebar-divider); }
-/* The right sidebar has the page's colour, so libadwaita's edge for a sidebar on
-   a view (.sidebar border: the text colour at 15%) instead of the dark shade the
-   left sidebar keeps, which read as a groove between two equal surfaces. */
-.right-sidebar { border-left-color: color-mix(in srgb, currentColor 15%, transparent); }
+/* The right sidebar has the page's colour, so no line between them: the dark
+   shade the left sidebar keeps read as a groove between two equal surfaces. The
+   border stays, transparent, so nothing moves. */
+.right-sidebar { border-left-color: transparent; }
 .topbar { border-bottom-color: transparent; }
 
 /* Page titles and journal dates: Text Editor's softer body-text grey. */
