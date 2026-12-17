@@ -5,8 +5,9 @@ native GNOME app: Adwaita colours, GNOME Files' sidebar, round GNOME buttons, li
 port of [Adwaita for Logseq](https://github.com/CR0CKER/adwaita-for-logseq) (v0.3.3), so Tine and
 Logseq look the same side by side.
 
-Built for **Tine 0.9.0** on GNOME 49. The CSS targets Tine's markup, which can change between
-releases.
+Built for **Tine 0.10** (checked against Tine Beta 0.10.0-beta.2) on GNOME 49. The CSS targets
+Tine's markup, which can change between releases; for Tine 0.9, use
+[v1.0.1](https://github.com/CR0CKER/adwaita-for-tine/releases/tag/v1.0.1).
 
 ![Adwaita for Tine in light mode: GNOME Files-style sidebar with Journals, All pages and Favorites, a flat header bar, and a page with tasks](docs/screenshots/light.png)
 
@@ -38,7 +39,8 @@ Logseq's **"Text Editor (Adwaita scheme)"** text colours, **Adwaita Sans** and *
    focus:
 
    ```bash
-   cp global.css ~/.config/page.tine.Tine/global.css
+   cp global.css ~/.config/page.tine.TineBeta/global.css   # Tine Beta
+   cp global.css ~/.config/page.tine.Tine/global.css       # stable Tine
    ```
 
    Or paste it in Settings → Appearance → Edit global CSS. Don't put it in the graph's
