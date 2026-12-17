@@ -856,7 +856,8 @@
    "count": 2,
    "icon": "list-add",
    "in": ":is(.sheet-grid-add-col, .sheet-grid-add-row)",
-   "font": "ui"
+   "font": "ui",
+   "size": 16
   },
   "components/SheetGrid.tsx ⋮": {
    "count": 1,
@@ -992,13 +993,15 @@
    "count": 1,
    "icon": "go-up",
    "in": ".toolbar-drag-handle ~ .settings-btn",
-   "font": "ui"
+   "font": "ui",
+   "size": 16
   },
   "components/ToolbarSettings.tsx ↓": {
    "count": 1,
    "icon": "go-down",
    "in": ".toolbar-drag-handle ~ .settings-btn",
-   "font": "ui"
+   "font": "ui",
+   "size": 16
   },
   "components/ToolbarSettings.tsx ⠿": {
    "count": 1,
@@ -1463,13 +1466,15 @@
    "count": 1,
    "icon": "media-playback-start",
    "in": ".media-chip-icon",
-   "font": "ui"
+   "font": "ui",
+   "size": 16
   },
   "render/inline.tsx ♪": {
    "count": 1,
    "icon": "audio-x-generic",
    "in": ".media-chip-icon",
-   "font": "ui"
+   "font": "ui",
+   "size": 16
   },
   "render/inline.tsx ⭐": {
    "count": 1,
@@ -1596,13 +1601,15 @@
    "count": 1,
    "icon": "pan-end",
    "in": ".settings-advanced-toggle span[aria-hidden]",
-   "font": "ui"
+   "font": "ui",
+   "size": 16
   },
   "settings.ftl settings-ui-advanced ▾": {
    "count": 1,
    "icon": "pan-down",
    "in": ".settings-advanced-toggle span[aria-hidden]",
-   "font": "ui"
+   "font": "ui",
+   "size": 16
   },
   "settings.ftl settings-ui-drag-holiday-photo-jpg →": {
    "count": 1,

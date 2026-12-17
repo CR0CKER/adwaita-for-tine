@@ -76,6 +76,8 @@ Also recommended:
 **Icons:**
 - GNOME's symbolic icons, at their own 16px, in place of Tine's: toolbar, sidebars, menus, dialogs,
   Settings, references, queries, sheets, comments, date pickers, the PDF viewer and the audio player.
+- Icon strengths as in GNOME Files: toolbar and dialog buttons in the full text colour, icons beside a
+  label and controls on a page at 70%, unavailable ones at 30%.
 - Also the symbols Tine adds inside notes: callouts, and links to PDFs, files, tweets and video
   times. Emoji and arrows you type, and page icons you set, stay as they are.
 - Kept: logos (Tine, GitHub), and signs that are text, such as the › between breadcrumbs.

@@ -47,6 +47,10 @@ TOKEN = re.compile(r"var\(--adw-icon-([a-z0-9-]+)\)")
 # Welcome dialog's "x") gets a font of its own, or it would turn up inside words.
 FONTS = {"ui": "Adwaita Symbols", "check": "Adwaita Symbols Check", "note": "Adwaita Symbols Note",
          "add": "Adwaita Symbols Add", "close": "Adwaita Symbols Close"}
+# GNOME draws "not starred" at 35% by itself; here the CSS sets the strength.
+UNDIMMED = {"non-starred"}
+# The "+" of a label at 11pt comes out at 16px.
+ADJUST = {"add": " size-adjust: 109.1%;"}
 UNIT = 100  # font units per icon pixel
 BASELINE = 2  # icon pixels below the text baseline: centres a 16px icon on the capitals
 
@@ -63,6 +67,8 @@ def uri(name: str) -> str:
     text = re.sub(r"<\?xml.*?\?>|<metadata>.*?</metadata>|<!--.*?-->", "", source(name), flags=re.S)
     text = re.sub(r'\s(gpa:[\w-]+|xmlns:(gpa|rdf|cc|dc))="[^"]*"', "", text)
     text = re.sub(r"url\((&quot;)?#gpa:[\w-]+(&quot;)?\) ", "", text)
+    if name in UNDIMMED:
+        text = re.sub(r'\sfill-opacity="[^"]*"', "", text)
     if "viewBox" not in text:
         text = text.replace("<svg", '<svg viewBox="0 0 16 16"', 1)
     text = re.sub(r">\s+<", "><", text.strip())
@@ -156,7 +162,7 @@ def build(css: str) -> str:
         out.append(",\n".join(f"svg{cond}" for cond in conds) + f" {{ --adw-svg: var(--adw-icon-{name}); }}")
     out += ["", "/* Typed characters. */"]
     for kind, family in FONTS.items():
-        out.append(f'@font-face {{ font-family: "{family}"; src: url("data:font/otf;base64,{font(family, glyphs[kind])}") format("opentype"); }}')
+        out.append(f'@font-face {{ font-family: "{family}"; src: url("data:font/otf;base64,{font(family, glyphs[kind])}") format("opentype");{ADJUST.get(kind, "")} }}')
     for kind, family in FONTS.items():
         out.append(",\n".join(places[kind]) + f' {{ font-family: "{family}", var(--tine-content-font); }}')
     out.append(",\n".join(sized) + " { font-size: 16px; line-height: 1; font-weight: 400; }")
