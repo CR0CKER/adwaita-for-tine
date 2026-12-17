@@ -122,7 +122,11 @@ Also recommended:
 
 **Page:**
 - The favourite star sits right after the page title, with Share and ⋯ after it, as flat 30px icon
-  buttons level with the middle of the title's letters. On journals they follow the carry buttons.
+  buttons level with the middle of the title's letters. A long title wraps beside them instead of
+  pushing them onto a line of their own. On journals they follow the carry buttons.
+- A pinned parent row (shown while you scroll a block's children) takes the colour of the reference
+  card or embed it sits in.
+- All pages scrolls with the page, not in a box of its own; the column headings stay in view.
 - The Table button sits in the Linked References heading, the section it changes, and is hidden on
   pages with no references. A favourite's star is filled in the text colour,
   not yellow.
@@ -131,7 +135,7 @@ Also recommended:
 - No pane header: the "Sidebar" label and its ✕ repeated the toolbar's sidebar button. Its menu
   (collapse, expand and close all) goes with it; each item's ⋯ still has "Close others" and
   "Collapse others".
-- Items as a flat list with separators, on the page background, with a shade line against the main
+- Items as a flat list with separators, on the page background, with no line against the main
   view; GTK's expander arrows (`pan-end`/`pan-down`, 16px).
 - Each item's ⋯ and ✕ are flat 24px circles with GNOME's `view-more` and `window-close` icons,
   shown on hover or keyboard focus (always on touch screens).
