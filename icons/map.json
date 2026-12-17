@@ -1,0 +1,1857 @@
+{
+ "tine": "v0.10.0-beta.2",
+ "svg": {
+  "?mediaEditors.ts": {
+   "count": 1,
+   "keep": "an empty drawing file, not an icon"
+  },
+  "built in code: blockSwipe.ts": {
+   "count": 2,
+   "keep": "touch-only swipe cue"
+  },
+  "circle cx=11 cy=11 r=7 | line x1=16.5 y1=16.5 x2=21 y2=21": {
+   "count": 2,
+   "icon": "edit-find"
+  },
+  "circle cx=12 cy=12 r=5 | path d=M12 2v3M12 19v3M2 12h3M19 12h3": {
+   "count": 1,
+   "icon": "weather-clear"
+  },
+  "circle cx=12 cy=12 r=9 | path d=M3 12h18 | path d=M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18z": {
+   "count": 1,
+   "icon": "web-browser"
+  },
+  "circle cx=18 cy=5.5 r=2.6 | circle cx=6 cy=12 r=2.6 | circle cx=18 cy=18.5 r=2.6 | line x1=8.3 y1=10.7 x2=15.7 y2=6.8 | line x1=8.3 y1=13.3 x2=15.7 y2=17.2": {
+   "count": 1,
+   "icon": "folder-publicshare"
+  },
+  "ellipse rx=7 cx=12 cy=5 ry=3 | path d=M5 5v7c0 1.66 3.13 3 7 3s7-1.34 7-3V5 | path d=M5 12v7c0 1.66 3.13 3 7 3s7-1.34 7-3v-7": {
+   "count": 1,
+   "icon": "folder"
+  },
+  "line x1=2.5 y1=6 x2=9.5 y2=6": {
+   "count": 1,
+   "icon": "window-minimize"
+  },
+  "path d=M12 1.5A10.5 10.5 0 0 0 8.68 22a.55.55 0 0 0 .73-.53c0-.26-.01-1.13-.02-2.05-2.92.64-3.54-1.24-3.54-1.24-.48-1.22-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.06.07 1.62 1.09 1.62 1.09.94 1.61 2.47 1.14 3.07.87.1-.68.37-1.14.66-1.4-2.33-.27-4.78-1.17-4.78-5.18 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.35.1-2.8 0 0 .88-.28 2.88 1.07a10 10 0 0 1 5.24 0c2-1.35 2.88-1.07 2.88-1.07.57 1.45.21 2.53.1 2.8.68.74 1.08 1.67 1.08 2.82 0 4.02-2.46 4.9-4.8 5.16.38.33.71.97.71 1.96 0 1.42-.01 2.56-.01 2.91 0 .28.19.61.74.51A10.5 10.5 0 0 0 12 1.5z": {
+   "count": 1,
+   "keep": "GitHub's logo"
+  },
+  "path d=M12 18V6M7 11l5-5 5 5M6 20h12": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "path d=M12 20h9 | path d=M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z": {
+   "count": 1,
+   "icon": "document-edit"
+  },
+  "path d=M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.5 11l5.6-1.9z": {
+   "count": 1,
+   "icon": "folder-new"
+  },
+  "path d=M12 3.5l2.6 5.27 5.82.85-4.21 4.1.99 5.79L12 16.77l-5.2 2.73.99-5.79-4.21-4.1 5.82-.85z": {
+   "count": 1,
+   "icon": "non-starred"
+  },
+  "path d=M12 6v12M7 13l5 5 5-5M6 4h12": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "path d=M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm-1 7V3.5L18.5 9H13z": {
+   "count": 1,
+   "icon": "text-x-generic"
+  },
+  "path d=M14 3h7v7M21 3l-9 9M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5": {
+   "count": 1,
+   "icon": "external-link"
+  },
+  "path d=M14 4h6v6M20 4l-8 8M18 13v6a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h6": {
+   "count": 1,
+   "icon": "external-link"
+  },
+  "path d=M15 14l4-4-4-4M19 10H9a4 4 0 0 0 0 8h2": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "path d=M15 5l-7 7 7 7": {
+   "count": 2,
+   "icon": "go-previous"
+  },
+  "path d=M16 14 V36 | path d=M32 14 V36 | path d=M48 14 V36 | path d=M16 36 H48 | path d=M32 36 V70": {
+   "count": 2,
+   "keep": "Tine's logo"
+  },
+  "path d=M16 1H4a2 2 0 0 0-2 2v14h2V3h12V1zm3 4H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 16H8V7h11v14z": {
+   "count": 1,
+   "icon": "edit-copy"
+  },
+  "path d=M17 5v5a4 4 0 0 1-4 4H6M9 10l-4 4 4 4": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "path d=M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z": {
+   "count": 1,
+   "icon": "view-refresh"
+  },
+  "path d=M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 00.12-.61l-1.92-3.32a.488.488 0 00-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 00-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96a.49.49 0 00-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.07.62-.07.94s.02.64.07.94l-2.03 1.58a.49.49 0 00-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32a.49.49 0 00-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z": {
+   "count": 1,
+   "icon": "applications-system"
+  },
+  "path d=M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l-3 3V11.5a10 10 0 0 1 20 0Z": {
+   "count": 4,
+   "icon": "user-available"
+  },
+  "path d=M21 12.8A9 9 0 1111.2 3 7 7 0 0021 12.8z": {
+   "count": 1,
+   "icon": "weather-clear-night"
+  },
+  "path d=M3 3 L9 9 M9 3 L3 9": {
+   "count": 1,
+   "icon": "window-close"
+  },
+  "path d=M3 6h18M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2m2 0v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6": {
+   "count": 2,
+   "icon": "user-trash"
+  },
+  "path d=M3 7a2 2 0 0 1 2-2h3.6l2 2H19a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z": {
+   "count": 1,
+   "icon": "folder"
+  },
+  "path d=M4 11.2 12 4l8 7.2V20h-5.5v-5.5h-5V20H4z": {
+   "count": 1,
+   "icon": "go-home"
+  },
+  "path d=M4 5h11a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2V5z | line x1=8 y1=9 x2=14 y2=9 | line x1=8 y1=12.5 x2=14 y2=12.5 | path d=M17 5h3v14a2 2 0 0 1-2 2 1 1 0 0 1-1-1V5z": {
+   "count": 1,
+   "icon": "accessories-text-editor"
+  },
+  "path d=M4 5h16l-6.2 7.1v5.4l-3.6 1.8v-7.2z": {
+   "count": 1,
+   "icon": "filter"
+  },
+  "path d=M4 8h13v5a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z | path d=M17 9h1.8a2.2 2.2 0 0 1 0 4.4H17 | path d=M8 3.2c-.6.7-.6 1.4 0 2.1M11.5 3.2c-.6.7-.6 1.4 0 2.1": {
+   "count": 1,
+   "icon": "coffee-mug"
+  },
+  "path d=M4 8h3l1.5-2h7L17 8h3v11H4z | circle cx=12 cy=13 r=3.2": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "path d=M5 6h14M11 12h8M5 18h14M6 9l3 3-3 3": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "path d=M5 6h14M5 12h8M5 18h14M15 9l-3 3 3 3": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "path d=M6 15l6-6 6 6": {
+   "count": 1,
+   "icon": "pan-up"
+  },
+  "path d=M6 6l12 12M18 6L6 18": {
+   "count": 2,
+   "icon": "window-close"
+  },
+  "path d=M6 9l6 6 6-6": {
+   "count": 1,
+   "icon": "pan-down"
+  },
+  "path d=M8 5l8 7-8 7z": {
+   "count": 3,
+   "icon": "pan-end"
+  },
+  "path d=M9 14l-4-4 4-4M5 10h10a4 4 0 0 1 0 8h-2": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "path d=M9 15l6-6M10 6l1-1a4 4 0 015.7 5.7l-1 1M14 18l-1 1a4 4 0 01-5.7-5.7l1-1": {
+   "count": 2,
+   "icon": "insert-link"
+  },
+  "path d=M9 5l7 7-7 7": {
+   "count": 2,
+   "icon": "go-next"
+  },
+  "path d=inPageReplaceOpen() ? \"M6 9l6 6 6-6\" : \"M9 6l6 6-6 6\"": {
+   "count": 1,
+   "icon": [
+    "M6 9l6 6 6-6=pan-down",
+    "M9 6l6 6-6 6=pan-end"
+   ]
+  },
+  "path d=m6 6 12 12M6 18 18 6": {
+   "count": 1,
+   "icon": "window-close"
+  },
+  "rect x=2.5 y=2.5 width=7 height=7": {
+   "count": 1,
+   "icon": "window-maximize"
+  },
+  "rect x=2.5 y=3.5 width=6 height=6 | path d=M4.5 3.5 V2.5 H9.5 V7.5 H8.5": {
+   "count": 1,
+   "icon": "window-restore"
+  },
+  "rect x=3 y=4 width=18 height=16 rx=2 | line x1=15 y1=4 x2=15 y2=20": {
+   "count": 1,
+   "icon": "sidebar-show-right"
+  },
+  "rect x=3 y=4 width=18 height=16 rx=2 | line x1=9 y1=4 x2=9 y2=20": {
+   "count": 1,
+   "icon": "sidebar-show"
+  },
+  "rect x=3 y=5 width=18 height=10 rx=2 | path d=M7 9h.01M11 9h.01M15 9h.01M8 12h8M8 18l4 3 4-3": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "rect x=4 y=4 width=16 height=16 rx=3 | path d=M8 12l3 3 5-7": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "rect x=4 y=5 width=16 height=15 rx=2 | path d=M8 3v4M16 3v4M4 10h16": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "rect x=4 y=5 width=16 height=16 rx=2 | line x1=4 y1=9.5 x2=20 y2=9.5": {
+   "count": 1,
+   "icon": "x-office-calendar"
+  },
+  "rect x=4 y=5 width=16 height=16 rx=2 | line x1=4 y1=9.5 x2=20 y2=9.5 | line x1=8.5 y1=3 x2=8.5 y2=7 | line x1=15.5 y1=3 x2=15.5 y2=7": {
+   "count": 1,
+   "icon": "x-office-calendar"
+  },
+  "rect x=4 y=5 width=16 height=16 rx=2 | path d=M4 9.5h16M8.5 3v4M15.5 3v4": {
+   "count": 1,
+   "icon": "x-office-calendar"
+  },
+  "rect x=6 y=6 width=12 height=12 rx=2": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "rect x=9 y=3 width=6 height=11 rx=3 | path d=M6 11a6 6 0 0 0 12 0M12 17v4M8 21h8": {
+   "count": 1,
+   "keep": "touch-only keyboard toolbar"
+  },
+  "rect x=9 y=9 width=11 height=11 rx=2 | path d=M5 15V5a2 2 0 0 1 2-2h10": {
+   "count": 2,
+   "icon": "edit-copy"
+  }
+ },
+ "char": {
+  "App.tsx •": {
+   "count": 1,
+   "keep": "text bullet"
+  },
+  "app.ftl app-move-onto-seams-edges ←": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "app.ftl app-move-onto-seams-edges ↑": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "app.ftl app-move-onto-seams-edges →": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "app.ftl app-move-onto-seams-edges ↓": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "app.ftl app-pane-split-navigation ←": {
+   "count": 2,
+   "keep": "key names"
+  },
+  "app.ftl app-pane-split-navigation ↑": {
+   "count": 2,
+   "keep": "key names"
+  },
+  "app.ftl app-pane-split-navigation →": {
+   "count": 2,
+   "keep": "key names"
+  },
+  "app.ftl app-pane-split-navigation ↓": {
+   "count": 2,
+   "keep": "key names"
+  },
+  "capture.tsx ←": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "capture.tsx ↑": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "capture.tsx →": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "capture.tsx ↓": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "components/AllPages.tsx ▴": {
+   "count": 1,
+   "icon": "pan-up",
+   "in": ".all-pages-col",
+   "font": "ui"
+  },
+  "components/AllPages.tsx ▾": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".all-pages-col",
+   "font": "ui"
+  },
+  "components/AudioOverlay.tsx ×": {
+   "count": 1,
+   "keep": "times sign in a counter"
+  },
+  "components/AudioOverlay.tsx ⏩": {
+   "count": 1,
+   "icon": "media-seek-forward",
+   "in": ".audio-btn",
+   "font": "ui"
+  },
+  "components/AudioOverlay.tsx ⏪": {
+   "count": 1,
+   "icon": "media-seek-backward",
+   "in": ".audio-btn",
+   "font": "ui"
+  },
+  "components/AudioOverlay.tsx ⏭": {
+   "count": 1,
+   "icon": "media-skip-forward",
+   "in": ".audio-btn",
+   "font": "ui"
+  },
+  "components/AudioOverlay.tsx ⏮": {
+   "count": 1,
+   "icon": "media-skip-backward",
+   "in": ".audio-btn",
+   "font": "ui"
+  },
+  "components/AudioOverlay.tsx ⏸": {
+   "count": 1,
+   "icon": "media-playback-pause",
+   "in": ".audio-btn",
+   "font": "ui"
+  },
+  "components/AudioOverlay.tsx ▶": {
+   "count": 1,
+   "icon": "media-playback-start",
+   "in": ".audio-btn",
+   "font": "ui"
+  },
+  "components/AudioOverlay.tsx ✕": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".audio-close",
+   "font": "ui",
+   "size": 16
+  },
+  "components/Block.tsx …": {
+   "count": 1,
+   "icon": "view-more",
+   "in": ".sel-toolbar-more",
+   "font": "ui",
+   "size": 16
+  },
+  "components/CalendarJump.tsx ‹": {
+   "count": 1,
+   "icon": "go-previous",
+   "in": ".dp-nav",
+   "font": "ui",
+   "size": 16
+  },
+  "components/CalendarJump.tsx ›": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".dp-nav",
+   "font": "ui",
+   "size": 16
+  },
+  "components/CommentEntry.tsx ×": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".comment-popup-toolbar > button",
+   "font": "ui",
+   "size": 16
+  },
+  "components/CommentEntry.tsx ‹": {
+   "count": 1,
+   "icon": "go-previous",
+   "in": ".comment-popup-toolbar > button",
+   "font": "ui",
+   "size": 16
+  },
+  "components/CommentEntry.tsx ›": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".comment-popup-toolbar > button",
+   "font": "ui",
+   "size": 16
+  },
+  "components/CommentParts.tsx ×": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".comment-delete",
+   "font": "ui",
+   "size": 16
+  },
+  "components/ConflictResolution.tsx ↑": {
+   "count": 1,
+   "icon": "go-up",
+   "in": ".page-conflict-nav > .settings-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/ConflictResolution.tsx ↓": {
+   "count": 1,
+   "icon": "go-down",
+   "in": ".page-conflict-nav > .settings-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/ConflictResolution.tsx ▴": {
+   "count": 1,
+   "icon": "pan-up",
+   "in": ".page-conflict-dockbar > [aria-hidden]",
+   "font": "ui",
+   "size": 16
+  },
+  "components/ConflictResolution.tsx ▾": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".page-conflict-dockbar > [aria-hidden]",
+   "font": "ui",
+   "size": 16
+  },
+  "components/ConflictResolution.tsx ⚠": {
+   "count": 1,
+   "icon": "dialog-warning",
+   "in": ".page-conflict-dockbar > [aria-hidden]",
+   "font": "ui",
+   "size": 16
+  },
+  "components/ContextMenu.tsx ⌫": {
+   "count": 1,
+   "icon": "edit-clear",
+   "in": ".ctx-h:last-child",
+   "font": "ui",
+   "size": 16
+  },
+  "components/ContextMenu.tsx ▸": {
+   "count": 1,
+   "icon": "pan-end",
+   "in": ".ctx-submenu > span",
+   "font": "ui"
+  },
+  "components/ContextMenu.tsx ✓": {
+   "count": 1,
+   "icon": "object-select",
+   "in": ".ctx-item",
+   "font": "check"
+  },
+  "components/ContextMenu.tsx ✕": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".ctx-color-none",
+   "font": "ui",
+   "size": 16
+  },
+  "components/DatePicker.tsx ×": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".dp-time-clear",
+   "font": "ui",
+   "size": 16
+  },
+  "components/DatePicker.tsx ‹": {
+   "count": 1,
+   "icon": "go-previous",
+   "in": ".dp-nav",
+   "font": "ui",
+   "size": 16
+  },
+  "components/DatePicker.tsx ›": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".dp-nav",
+   "font": "ui",
+   "size": 16
+  },
+  "components/DiffRows.tsx …": {
+   "count": 1,
+   "keep": "ellipsis as text"
+  },
+  "components/DiffRows.tsx ⌃": {
+   "count": 1,
+   "icon": "pan-up",
+   "in": ".sync-merge-expand",
+   "font": "ui"
+  },
+  "components/DiffRows.tsx ⌄": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".sync-merge-expand",
+   "font": "ui"
+  },
+  "components/EmbedMacro.tsx …": {
+   "count": 1,
+   "keep": "ellipsis as text"
+  },
+  "components/EmbedMacro.tsx ›": {
+   "count": 3,
+   "keep": "separator between breadcrumbs or names, set as text"
+  },
+  "components/ErrorToastHistory.tsx ×": {
+   "count": 1,
+   "keep": "times sign in a counter"
+  },
+  "components/FolderExportMembership.tsx −": {
+   "count": 1,
+   "keep": "minus sign in a change list or key name"
+  },
+  "components/FormulaEditor.tsx ×": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "components/FormulaEditor.tsx ÷": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "components/FormulaEditor.tsx −": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "components/FormulaEditor.tsx ≠": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "components/FormulaEditor.tsx ≤": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "components/FormulaEditor.tsx ≥": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "components/HelpShortcuts.tsx ?": {
+   "count": 1,
+   "keep": "question mark as text"
+  },
+  "components/HelpShortcuts.tsx ×": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".help-keycap-button + .help-reset[aria-label]",
+   "font": "ui",
+   "size": 16
+  },
+  "components/JournalConflictFileRow.tsx ▸": {
+   "count": 1,
+   "icon": "pan-end",
+   "in": ".settings-asset-name",
+   "font": "ui"
+  },
+  "components/JournalConflictFileRow.tsx ▾": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".settings-asset-name",
+   "font": "ui"
+  },
+  "components/JournalFilenamePanel.tsx →": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".journal-conflict-preview",
+   "font": "ui"
+  },
+  "components/LiveRefGroup.tsx …": {
+   "count": 1,
+   "keep": "ellipsis as text"
+  },
+  "components/LiveRefGroup.tsx ›": {
+   "count": 1,
+   "keep": "separator between breadcrumbs or names, set as text"
+  },
+  "components/Macro.tsx ▲": {
+   "count": 1,
+   "icon": "pan-up",
+   "in": ".query-table th",
+   "font": "ui"
+  },
+  "components/Macro.tsx ▼": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".query-table th",
+   "font": "ui"
+  },
+  "components/MediaMacros.tsx ⏱": {
+   "count": 1,
+   "icon": "document-open-recent",
+   "in": ".youtube-ts",
+   "font": "note"
+  },
+  "components/MediaMacros.tsx 🐦": {
+   "count": 2,
+   "icon": "user-available",
+   "in": ".tweet-link",
+   "font": "note"
+  },
+  "components/MediaMacros.tsx 📎": {
+   "count": 1,
+   "icon": "mail-attachment",
+   "in": ".zotero-ref",
+   "font": "note"
+  },
+  "components/Page.tsx ›": {
+   "count": 1,
+   "keep": "separator between breadcrumbs or names, set as text"
+  },
+  "components/Page.tsx ⋯": {
+   "count": 1,
+   "icon": "view-more",
+   "by": "hand"
+  },
+  "components/PdfOutlineTree.tsx ▸": {
+   "count": 1,
+   "icon": "pan-end",
+   "in": ".pdf-outline-disclosure",
+   "font": "ui",
+   "size": 16
+  },
+  "components/PdfOutlineTree.tsx ▾": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".pdf-outline-disclosure",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QueryActions.tsx ⋯": {
+   "count": 1,
+   "icon": "view-more",
+   "in": ".qc-actions > summary",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QueryDisplay.tsx ×": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".qd-row > .settings-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QueryDisplay.tsx ↑": {
+   "count": 1,
+   "icon": "go-up",
+   "in": ".qd-row > .settings-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QueryDisplay.tsx ↓": {
+   "count": 1,
+   "icon": "go-down",
+   "in": ".qd-row > .settings-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QueryMacroActions.tsx ⚙": {
+   "count": 1,
+   "icon": "applications-system",
+   "in": ".qc-edit > span",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QueryPlanningDatePick.tsx ≤": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "components/QueryPlanningDatePick.tsx ≥": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "components/QueryResultParts.tsx ✎": {
+   "count": 1,
+   "icon": "document-edit",
+   "in": ".query-page-props-edit",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QuerySheet.tsx ?": {
+   "count": 1,
+   "keep": "question mark as text"
+  },
+  "components/QuerySheet.tsx ×": {
+   "count": 2,
+   "icon": "window-close",
+   "in": ".qs-row-remove",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QuerySheet.tsx ≤": {
+   "count": 2,
+   "keep": "maths and comparison signs"
+  },
+  "components/QuerySheet.tsx ≥": {
+   "count": 2,
+   "keep": "maths and comparison signs"
+  },
+  "components/QuerySheet.tsx ⋮": {
+   "count": 3,
+   "icon": "view-more",
+   "in": ".qs-row-menu",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QuerySheet.tsx ▾": {
+   "count": 2,
+   "icon": "pan-down",
+   "in": ":is(.qs-field, .qs-op)",
+   "font": "ui"
+  },
+  "components/QueryWorkspace.tsx ×": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".query-advanced-header > button",
+   "font": "ui",
+   "size": 16
+  },
+  "components/QuickShareAll.tsx −": {
+   "count": 1,
+   "keep": "minus sign in a change list or key name"
+  },
+  "components/QuickShareAll.tsx ✕": {
+   "count": 1,
+   "icon": "window-close",
+   "by": "hand"
+  },
+  "components/QuickShareDialog.tsx −": {
+   "count": 1,
+   "keep": "minus sign in a change list or key name"
+  },
+  "components/QuickShareDialog.tsx ✕": {
+   "count": 1,
+   "icon": "window-close",
+   "by": "hand"
+  },
+  "components/QuickSwitcher.tsx ↑": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "components/QuickSwitcher.tsx ↓": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "components/QuickSwitcher.tsx ↵": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "components/QuickSwitcher.tsx ⇧": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "components/QuickSwitcher.tsx ⌘": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "components/ReferenceEvidence.tsx •": {
+   "count": 1,
+   "keep": "text bullet"
+  },
+  "components/RightSidebar.tsx ›": {
+   "count": 2,
+   "keep": "separator between breadcrumbs or names, set as text"
+  },
+  "components/RightSidebar.tsx ⋯": {
+   "count": 3,
+   "icon": "view-more",
+   "by": "hand",
+   "note": "one is an elided breadcrumb, left as text"
+  },
+  "components/RightSidebar.tsx ▸": {
+   "count": 3,
+   "icon": "pan-end",
+   "by": "hand"
+  },
+  "components/RightSidebar.tsx ✕": {
+   "count": 2,
+   "icon": "window-close",
+   "by": "hand"
+  },
+  "components/SearchResultRow.tsx ›": {
+   "count": 1,
+   "keep": "separator between breadcrumbs or names, set as text"
+  },
+  "components/Settings.tsx +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".settings-btn:has(+ .mono), .mono + .settings-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/Settings.tsx ‹": {
+   "count": 1,
+   "keep": "phone Settings only"
+  },
+  "components/Settings.tsx →": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".settings-asset-name",
+   "font": "ui"
+  },
+  "components/Settings.tsx −": {
+   "count": 1,
+   "icon": "list-remove",
+   "in": ".settings-btn:has(+ .mono), .mono + .settings-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/Settings.tsx □": {
+   "count": 1,
+   "icon": "window-maximize",
+   "by": "hand"
+  },
+  "components/Settings.tsx ✕": {
+   "count": 1,
+   "icon": "window-close",
+   "by": "hand"
+  },
+  "components/Settings.tsx ❐": {
+   "count": 1,
+   "icon": "window-restore",
+   "by": "hand"
+  },
+  "components/ShareDialog.tsx ✕": {
+   "count": 1,
+   "icon": "window-close",
+   "by": "hand"
+  },
+  "components/SheetAggregateFooter.tsx ✓": {
+   "count": 1,
+   "icon": "object-select",
+   "in": ".ctx-item",
+   "font": "check"
+  },
+  "components/SheetBoard.tsx +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".sheet-ghost-plus",
+   "font": "ui",
+   "size": 16
+  },
+  "components/SheetBoard.tsx ⋮": {
+   "count": 1,
+   "icon": "view-more",
+   "in": ".sheet-cell-handle",
+   "font": "ui",
+   "size": 16
+  },
+  "components/SheetFieldValue.tsx ⚠": {
+   "count": 1,
+   "icon": "dialog-warning",
+   "in": ".sheet-formula-error",
+   "font": "ui",
+   "size": 16
+  },
+  "components/SheetGrid.tsx +": {
+   "count": 2,
+   "icon": "list-add",
+   "in": ":is(.sheet-grid-add-col, .sheet-grid-add-row)",
+   "font": "ui"
+  },
+  "components/SheetGrid.tsx ⋮": {
+   "count": 1,
+   "icon": "view-more",
+   "in": ".sheet-cell-handle",
+   "font": "ui",
+   "size": 16
+  },
+  "components/SheetTable.tsx +": {
+   "count": 3,
+   "icon": "list-add",
+   "in": ".sheet-ghost-plus",
+   "font": "ui",
+   "size": 16
+  },
+  "components/SheetTable.tsx ×": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".sheet-table-only-sort",
+   "font": "ui"
+  },
+  "components/SheetTable.tsx ⋮": {
+   "count": 2,
+   "icon": "view-more",
+   "in": ".sheet-cell-handle",
+   "font": "ui",
+   "size": 16
+  },
+  "components/SheetTable.tsx ▲": {
+   "count": 1,
+   "icon": "pan-up",
+   "in": ":is(.sheet-title-header, .sheet-field-header)",
+   "font": "ui"
+  },
+  "components/SheetTable.tsx ▼": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ":is(.sheet-title-header, .sheet-field-header)",
+   "font": "ui"
+  },
+  "components/SidebarFavorites.tsx ×": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".nav-fav-group-delete",
+   "font": "ui",
+   "size": 16
+  },
+  "components/SidebarFavorites.tsx ⭐": {
+   "count": 2,
+   "icon": "non-starred",
+   "by": "hand"
+  },
+  "components/SidebarTabs.tsx ✕": {
+   "count": 1,
+   "icon": "window-close",
+   "by": "hand"
+  },
+  "components/SidebarTabs.tsx 📌": {
+   "count": 1,
+   "icon": "view-pin",
+   "by": "hand"
+  },
+  "components/TabBar.tsx ›": {
+   "count": 1,
+   "keep": "separator between breadcrumbs or names, set as text"
+  },
+  "components/TabBar.tsx ⌄": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".tab-overview-trigger",
+   "font": "ui",
+   "size": 16
+  },
+  "components/TabBar.tsx ✓": {
+   "count": 1,
+   "icon": "object-select",
+   "in": ".tab-overview-active",
+   "font": "ui",
+   "size": 16
+  },
+  "components/TabBar.tsx ✕": {
+   "count": 2,
+   "icon": "window-close",
+   "in": ".tab-overview-close",
+   "font": "ui",
+   "size": 16,
+   "note": "the tab's own close button is styled in global.css"
+  },
+  "components/TabBar.tsx ⠿": {
+   "count": 1,
+   "icon": "list-drag-handle",
+   "in": ".tab-overview-drag-handle",
+   "font": "ui",
+   "size": 16
+  },
+  "components/TabBar.tsx 📌": {
+   "count": 2,
+   "icon": "view-pin",
+   "by": "hand"
+  },
+  "components/ThemeChoice.tsx ◐": {
+   "count": 1,
+   "icon": "contrast",
+   "by": "hand"
+  },
+  "components/ThemeChoice.tsx ☀": {
+   "count": 1,
+   "icon": "weather-clear",
+   "in": ".theme-ico",
+   "font": "ui",
+   "size": 16
+  },
+  "components/ThemeChoice.tsx ☾": {
+   "count": 1,
+   "icon": "weather-clear-night",
+   "in": ".theme-ico",
+   "font": "ui",
+   "size": 16
+  },
+  "components/ThemeSettings.tsx ●": {
+   "count": 1,
+   "keep": "colour swatch"
+  },
+  "components/Toasts.tsx ×": {
+   "count": 3,
+   "icon": "window-close",
+   "in": ":is(.toast-close, .lightbox-close)",
+   "font": "ui",
+   "size": 16,
+   "note": "the third is a counter, left as text"
+  },
+  "components/ToolbarSettings.tsx ↑": {
+   "count": 1,
+   "icon": "go-up",
+   "in": ".toolbar-drag-handle ~ .settings-btn",
+   "font": "ui"
+  },
+  "components/ToolbarSettings.tsx ↓": {
+   "count": 1,
+   "icon": "go-down",
+   "in": ".toolbar-drag-handle ~ .settings-btn",
+   "font": "ui"
+  },
+  "components/ToolbarSettings.tsx ⠿": {
+   "count": 1,
+   "icon": "list-drag-handle",
+   "in": ".toolbar-drag-handle",
+   "font": "ui",
+   "size": 16
+  },
+  "components/Welcome.tsx x": {
+   "count": 1,
+   "icon": "window-close",
+   "in": ".welcome-close",
+   "font": "close",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx ‹": {
+   "count": 1,
+   "icon": "go-previous",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx ›": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx ↑": {
+   "count": 1,
+   "icon": "go-up",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx ↓": {
+   "count": 1,
+   "icon": "go-down",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx ↔": {
+   "count": 1,
+   "icon": "object-flip-horizontal",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx ↕": {
+   "count": 1,
+   "icon": "object-flip-vertical",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx −": {
+   "count": 1,
+   "icon": "list-remove",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx ⋯": {
+   "count": 1,
+   "icon": "view-more",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx ⌘": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "components/pdfViewerView.tsx ▭": {
+   "count": 1,
+   "icon": "draw-rectangle",
+   "by": "hand"
+  },
+  "components/pdfViewerView.tsx ☷": {
+   "count": 1,
+   "icon": "view-list-bullet",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx ✕": {
+   "count": 3,
+   "icon": "window-close",
+   "in": ":is(.pdf-viewer .icon-btn, .pdf-hl-remove)",
+   "font": "ui",
+   "size": 16
+  },
+  "components/pdfViewerView.tsx 🔍": {
+   "count": 1,
+   "icon": "edit-find",
+   "in": ".pdf-viewer .icon-btn",
+   "font": "ui",
+   "size": 16
+  },
+  "components/querySheetParts.tsx →": {
+   "count": 2,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "components/querySheetParts.tsx ⋮": {
+   "count": 2,
+   "icon": "list-drag-handle",
+   "by": "hand"
+  },
+  "components/querySheetParts.tsx ▾": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".qs-anchor-button",
+   "font": "ui"
+  },
+  "components/querySheetParts.tsx ○": {
+   "count": 1,
+   "icon": "radio",
+   "in": ".qs-enabled",
+   "font": "ui",
+   "size": 16
+  },
+  "components/querySheetParts.tsx ●": {
+   "count": 1,
+   "icon": "radio-checked",
+   "in": ".qs-enabled",
+   "font": "ui",
+   "size": 16
+  },
+  "components/querySheetParts.tsx ⚙": {
+   "count": 1,
+   "icon": "applications-system",
+   "in": ".qs-gear",
+   "font": "ui",
+   "size": 16
+  },
+  "context-menu.ftl context-menu-child-view ✓": {
+   "count": 1,
+   "icon": "object-select",
+   "in": ".ctx-item",
+   "font": "check"
+  },
+  "context-menu.ftl context-menu-ui-carry-unfinished-tasks-today →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "context-menu.ftl context-menu-ui-group-by →": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".ctx-submenu > span",
+   "font": "ui"
+  },
+  "context-menu.ftl context-menu-ui-hierarchify-by →": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".ctx-submenu > span",
+   "font": "ui"
+  },
+  "context-menu.ftl context-menu-ui-no-grouping ✓": {
+   "count": 1,
+   "icon": "object-select",
+   "in": ".ctx-item",
+   "font": "check"
+  },
+  "context-menu.ftl context-menu-ui-show-children-as →": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".ctx-submenu > span",
+   "font": "ui"
+  },
+  "context-menu.ftl context-menu-ui-used-for-new-journals ✓": {
+   "count": 1,
+   "icon": "object-select",
+   "in": ".ctx-item",
+   "font": "check"
+  },
+  "date.ftl date-date-picker-add-time +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".dp-addtime",
+   "font": "add"
+  },
+  "document/convert.ts 👋": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "editor-block.ftl editor-block-click-to-zoom-shift-click-sidebar-ctrl-cmd-click-or-middle-click-new-tab-alt-click-other-pane-drag-to-move →": {
+   "count": 3,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "editor-block.ftl editor-block-open-block-references-shift-click-sidebar →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "editor/cm6Formatting.tsx …": {
+   "count": 1,
+   "icon": "view-more",
+   "in": ".sel-toolbar-more",
+   "font": "ui",
+   "size": 16
+  },
+  "editor/queryViewSettings.ts ↑": {
+   "count": 1,
+   "keep": "plain-text summary of a sort order"
+  },
+  "editor/queryViewSettings.ts ↓": {
+   "count": 1,
+   "keep": "plain-text summary of a sort order"
+  },
+  "export.ftl export-modal-level ≤": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "export.ftl export-modal-links-text →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "git.ftl git-settings-sign-in-hint →": {
+   "count": 4,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "git.ftl git-setup-off →": {
+   "count": 2,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "graph.ftl graph-choose-a-folder-inside-on-my-iphone →": {
+   "count": 2,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "graph.ftl graph-tineoutline-can-only-create-graphs-inside-on →": {
+   "count": 2,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "graph.ftl graph-tineoutline-can-only-open-folders-inside-on →": {
+   "count": 2,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "graph.ftl owner-protection-fix-windows-access →": {
+   "count": 2,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "interface.ftl capture-page-title-optional-if-empty-appended-to-today →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "links.ftl links-consent-device-hint →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "links.ftl links-outside-file-unreadable-name �": {
+   "count": 1,
+   "keep": "part of a sentence"
+  },
+  "macro.ftl macro-ref-blocks-shift-click-sidebar-ctrl-cmd-click-or-middle-click-new →": {
+   "count": 3,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "navigation.ftl sidebar-favorites-new-group +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".nav-fav-add-group",
+   "font": "add"
+  },
+  "navigation.ftl sidebar-new-page +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".new-page-btn",
+   "font": "add"
+  },
+  "navigation.ftl workspace-switcher-new-workspace +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".workspace-new-btn",
+   "font": "add"
+  },
+  "page.ftl page-ui-add-block +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".page-trailing-block-target > span",
+   "font": "add"
+  },
+  "page.ftl page-ui-carry-unfinished-tasks-today →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "page.ftl page-ui-double-click-to-rename-shift-click-sidebar-ctrl-middle →": {
+   "count": 3,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "page.ftl page-ui-table ⊞": {
+   "count": 1,
+   "icon": "x-office-spreadsheet",
+   "by": "hand"
+  },
+  "plugins.ftl plugins-installed-plugins ←": {
+   "count": 1,
+   "icon": "go-previous",
+   "in": ".settings-link",
+   "font": "ui"
+  },
+  "plugins.ftl plugins-plugin-package-is-too-large-manifest ≤": {
+   "count": 2,
+   "keep": "maths and comparison signs"
+  },
+  "query-calm.ftl query-calm-relative-date ±": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "query.ftl query-display-add-column +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".qd-add",
+   "font": "add"
+  },
+  "query.ftl query-display-add-property +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".qd-add",
+   "font": "add"
+  },
+  "query.ftl query-display-add-sort +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".qd-add",
+   "font": "add"
+  },
+  "query.ftl query-prose-advanced ⟨": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "query.ftl query-prose-advanced ⟩": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "query.ftl query-prose-attribute-test ≤": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "query.ftl query-prose-attribute-test ≥": {
+   "count": 1,
+   "keep": "maths and comparison signs"
+  },
+  "query.ftl query-query-display-count +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".settings-btn:has(+ .qd-add)",
+   "font": "add"
+  },
+  "query.ftl query-query-sheet-parts-add-condition +": {
+   "count": 1,
+   "icon": "list-add",
+   "in": ".qs-add",
+   "font": "add"
+  },
+  "query.ftl query-query-sheet-parts-group-selected ▾": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".qs-group-selected",
+   "font": "ui"
+  },
+  "query.ftl query-text-vocabulary-guide →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "quick-share.ftl quick-share-all-pending →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "quick-share.ftl quick-share-definition-missing →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "quick-share.ftl quick-share-key-on-device →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "quick-share.ftl quick-share-membership −": {
+   "count": 1,
+   "keep": "minus sign in a change list or key name"
+  },
+  "render.ftl render-click-to-go-to-the-block-shift-click-sidebar-right-click-for-more →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "render.ftl render-click-to-open-the-highlight-in-its-pdf-shift-click-sidebar-right-click-for-more →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "render.ftl render-expand ⤢": {
+   "count": 1,
+   "icon": "view-fullscreen",
+   "in": ".media-audio-widen",
+   "font": "ui"
+  },
+  "render/ExternalPdfLink.tsx 📄": {
+   "count": 1,
+   "icon": "text-x-generic",
+   "in": ".pdf-link",
+   "font": "note"
+  },
+  "render/PdfAssetLink.tsx 📄": {
+   "count": 1,
+   "icon": "text-x-generic",
+   "in": ".pdf-link",
+   "font": "note"
+  },
+  "render/PeekPopup.tsx …": {
+   "count": 1,
+   "keep": "ellipsis as text"
+  },
+  "render/body.tsx ⚠": {
+   "count": 1,
+   "icon": "dialog-warning",
+   "by": "hand"
+  },
+  "render/body.tsx ❗": {
+   "count": 1,
+   "icon": "help-about",
+   "by": "hand"
+  },
+  "render/body.tsx 💡": {
+   "count": 1,
+   "icon": "dialog-information",
+   "by": "hand"
+  },
+  "render/body.tsx 📌": {
+   "count": 1,
+   "icon": "view-pin",
+   "by": "hand"
+  },
+  "render/body.tsx 📝": {
+   "count": 1,
+   "icon": "document-edit",
+   "by": "hand"
+  },
+  "render/body.tsx 🚨": {
+   "count": 1,
+   "icon": "software-update-urgent",
+   "by": "hand"
+  },
+  "render/emoji.tsx ‼": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/emoji.tsx ㊙": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/emoji.tsx 🀀": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/inline.tsx ▶": {
+   "count": 1,
+   "icon": "media-playback-start",
+   "in": ".media-chip-icon",
+   "font": "ui"
+  },
+  "render/inline.tsx ♪": {
+   "count": 1,
+   "icon": "audio-x-generic",
+   "in": ".media-chip-icon",
+   "font": "ui"
+  },
+  "render/inline.tsx ⭐": {
+   "count": 1,
+   "icon": "non-starred",
+   "by": "hand"
+  },
+  "render/inline.tsx 🖼": {
+   "count": 2,
+   "icon": "image-x-generic",
+   "in": ":is(.inline-image-missing, .inline-image-unavailable)",
+   "font": "note"
+  },
+  "render/renderedText.ts ⁺": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/renderedText.ts ⁻": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/renderedText.ts ⁼": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/renderedText.ts ⁽": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/renderedText.ts ⁾": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/renderedText.ts ₊": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/renderedText.ts ₋": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/renderedText.ts ₌": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/renderedText.ts ₍": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/renderedText.ts ₎": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/textDirection.ts ﷿": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/typography.ts ←": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/typography.ts →": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/typography.ts ⇒": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/typography.ts ⟵": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/typography.ts ⟶": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/typography.ts ⟷": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "render/typography.ts ⟺": {
+   "count": 1,
+   "keep": "note content, or the code that reads it"
+  },
+  "seen/SeenHeader.tsx ▸": {
+   "count": 1,
+   "icon": "pan-end",
+   "in": ".seen-removed-caret",
+   "font": "ui",
+   "size": 16
+  },
+  "seen/SeenHeader.tsx ▾": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".seen-removed-caret",
+   "font": "ui",
+   "size": 16
+  },
+  "settings.ftl settings-cm6-description →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-journal-file-renamed →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-page-a-z →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-priority-a-c →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-search-result-location ›": {
+   "count": 1,
+   "keep": "separator between breadcrumbs or names, set as text"
+  },
+  "settings.ftl settings-show-help-button-hint →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-ui-advanced ▸": {
+   "count": 1,
+   "icon": "pan-end",
+   "in": ".settings-advanced-toggle span[aria-hidden]",
+   "font": "ui"
+  },
+  "settings.ftl settings-ui-advanced ▾": {
+   "count": 1,
+   "icon": "pan-down",
+   "in": ".settings-advanced-toggle span[aria-hidden]",
+   "font": "ui"
+  },
+  "settings.ftl settings-ui-drag-holiday-photo-jpg →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-ui-edit →": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".settings-link",
+   "font": "ui"
+  },
+  "settings.ftl settings-ui-in-the-quick-capture-window-on-enter-files-the →": {
+   "count": 2,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-ui-match-logseq ↩": {
+   "count": 1,
+   "icon": "edit-undo",
+   "in": ".og-revert",
+   "font": "ui"
+  },
+  "settings.ftl settings-ui-no-orphaned-media-every-asset-is-referenced 🎉": {
+   "count": 1,
+   "keep": "part of a sentence"
+  },
+  "settings.ftl settings-ui-paste-an-image →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-ui-rescan ↻": {
+   "count": 1,
+   "icon": "view-refresh",
+   "in": ".spellcheck-rescan",
+   "font": "ui"
+  },
+  "settings.ftl settings-ui-show-arrows-and-dashes-as-glyphs-en-dash-em →": {
+   "count": 6,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-ui-show-arrows-and-dashes-as-glyphs-en-dash-em ⟶": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-ui-show-the-carry-buttons-next-to-journal-titles-off →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-ui-smaller-ctrl −": {
+   "count": 1,
+   "keep": "minus sign in a change list or key name"
+  },
+  "settings.ftl settings-ui-template-inserted-into-a-new-day-s-journal-saved →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-ui-tick-the-dictionaries-to-check-several-at-once-is →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "settings.ftl settings-ui-which-markers-tab-cycle-through-and-what-new-tasks ↵": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "settings.ftl settings-ui-which-markers-tab-cycle-through-and-what-new-tasks ⌘": {
+   "count": 1,
+   "keep": "key names"
+  },
+  "settings.ftl settings-ui-zoom-the-whole-interface-ctrl-ctrl-ctrl-0-or −": {
+   "count": 1,
+   "keep": "minus sign in a change list or key name"
+  },
+  "sheet.ftl sheet-sheet-table-type →": {
+   "count": 1,
+   "icon": "go-next",
+   "in": ".ctx-submenu > span",
+   "font": "ui"
+  },
+  "styles/settingsControls.css ‹": {
+   "count": 1,
+   "keep": "phone Settings only"
+  },
+  "styles/settingsControls.css ›": {
+   "count": 1,
+   "keep": "phone Settings only"
+  },
+  "toasts.ftl conflict-resolution-file-renamed →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "toasts.ftl debug-debug-logging-is-on →": {
+   "count": 1,
+   "keep": "arrow inside a sentence or tooltip"
+  },
+  "welcome.ftl welcome-on-iphone-and-ipad-graphs-can-live →": {
+   "count": 2,
+   "keep": "arrow inside a sentence or tooltip"
+  }
+ },
+ "css": {
+  "styles/app.css .block-checkbox.checked::after": {
+   "count": 1,
+   "icon": "object-select",
+   "by": "hand"
+  },
+  "styles/app.css .block-task-checkbox.checked::after": {
+   "count": 1,
+   "icon": "object-select",
+   "by": "hand"
+  },
+  "styles/app.css .settings-select": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "styles/app.css .sheet-checkbox:checked::after, .themed-checkbox:checked::after": {
+   "count": 1,
+   "icon": "object-select",
+   "by": "hand"
+  }
+ },
+ "native": {
+  "components/AnnotationVisibilitySettings.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/AudioOverlay.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/ConflictResolution.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/ContentWidthFields.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/DatePicker.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/ExportModal.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/FolderExportMembership.tsx <summary>": {
+   "count": 1,
+   "icon": "pan-end",
+   "by": "hand"
+  },
+  "components/FormulaEditor.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/GitAutocommitSetting.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/HelpShortcuts.tsx <summary>": {
+   "count": 1,
+   "icon": "pan-end",
+   "by": "hand"
+  },
+  "components/JournalTemplateField.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/LanguageSetting.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/Macro.tsx <summary>": {
+   "count": 1,
+   "icon": "pan-end",
+   "by": "hand"
+  },
+  "components/OwnerProtectionNotice.tsx <summary>": {
+   "count": 1,
+   "icon": "pan-end",
+   "by": "hand"
+  },
+  "components/Page.tsx <summary>": {
+   "count": 2,
+   "icon": "pan-end",
+   "by": "hand"
+  },
+  "components/PluginsTab.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/QueryActions.tsx <summary>": {
+   "count": 1,
+   "keep": "hidden by Tine; the button shows its own character"
+  },
+  "components/QueryPlanningDatePick.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/QueryResultParts.tsx <summary>": {
+   "count": 1,
+   "icon": "pan-end",
+   "by": "hand"
+  },
+  "components/QueryWorkspace.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/QuickShareAll.tsx <summary>": {
+   "count": 1,
+   "icon": "pan-end",
+   "by": "hand"
+  },
+  "components/QuickShareDialog.tsx <summary>": {
+   "count": 1,
+   "icon": "pan-end",
+   "by": "hand"
+  },
+  "components/Settings.tsx <select>": {
+   "count": 5,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/SheetBoard.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/StyleKnobsSettings.tsx <select>": {
+   "count": 1,
+   "icon": "pan-down",
+   "by": "hand"
+  },
+  "components/ThemeSettings.tsx <select>": {
+   "count": 2,
+   "icon": "pan-down",
+   "by": "hand"
+  }
+ }
+}

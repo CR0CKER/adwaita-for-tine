@@ -22,12 +22,27 @@ SOFTWARE.
 
 ---
 
-global.css embeds icons from third parties, under their own licenses:
+icons/ holds icons from third parties, under their own licenses. global.css embeds
+them, as masks and as the glyphs of small fonts:
 
-- GNOME's Adwaita symbolic icons (window-close, window-maximize,
-  window-restore, pan-down, pan-end, view-more, view-list), their paths copied unchanged
-  from the GNOME Project's adwaita-icon-theme 49.0, under LGPL-3.0-only or
-  CC-BY-SA-3.0.
+- GNOME's Adwaita symbolic icons, their paths copied unchanged from the GNOME
+  Project's adwaita-icon-theme 49.0, under LGPL-3.0-only or CC-BY-SA-3.0.
   https://gitlab.gnome.org/GNOME/adwaita-icon-theme/-/tree/49.0
-- Tabler Icons (files, file, star, chevron-down, table), under the MIT License,
-  Copyright (c) 2020-2024 Paweł Kuna. https://tabler.io/icons
+  accessories-text-editor, applications-system, audio-x-generic,
+  dialog-information, dialog-warning, document-edit, document-open-recent,
+  edit-clear, edit-copy, edit-find, edit-undo, folder, folder-new,
+  folder-publicshare, go-down, go-home, go-next, go-previous, go-up,
+  help-about, image-x-generic, insert-link, list-add, list-drag-handle,
+  list-remove, mail-attachment, media-playback-pause, media-playback-start,
+  media-seek-backward, media-seek-forward, media-skip-backward,
+  media-skip-forward, non-starred, object-flip-horizontal,
+  object-flip-vertical, object-select, pan-down, pan-end, pan-up, radio,
+  radio-checked, sidebar-show, sidebar-show-right, software-update-urgent,
+  starred, text-x-generic, user-available, user-trash, view-fullscreen,
+  view-list, view-list-bullet, view-more, view-paged, view-pin, view-refresh,
+  weather-clear, weather-clear-night, web-browser, window-close,
+  window-maximize, window-minimize, window-restore, x-office-calendar,
+  x-office-spreadsheet.
+- GNOME's icon-development-kit (commit ec29596a), under CC0 1.0.
+  https://gitlab.gnome.org/Teams/Design/icon-development-kit
+  coffee-mug, contrast, draw-rectangle, external-link, filter.

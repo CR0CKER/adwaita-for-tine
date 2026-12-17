@@ -1,9 +1,10 @@
 # Adwaita for Tine
 
 Makes [Tine](https://github.com/martinkoutecky/tine), the Logseq-compatible outliner, look like a
-native GNOME app: Adwaita colours, GNOME Files' sidebar, round GNOME buttons, light and dark. It is a
-port of [Adwaita for Logseq](https://github.com/CR0CKER/adwaita-for-logseq) (v0.3.3), so Tine and
-Logseq look the same side by side.
+native GNOME app: Adwaita colours, GNOME's icons throughout, GNOME Files' sidebar, round GNOME
+buttons, light and dark. It is a port of
+[Adwaita for Logseq](https://github.com/CR0CKER/adwaita-for-logseq) (v0.3.3), so Tine and Logseq look
+alike side by side. One difference: that theme keeps Logseq's own icons in the sidebar.
 
 Built for **Tine 0.10** (checked against Tine Beta 0.10.0-beta.2) on GNOME 49. The CSS targets
 Tine's markup, which can change between releases; for Tine 0.9, use
@@ -72,6 +73,15 @@ Also recommended:
 - Indent guides in one neutral grey (Tine 0.10 colours them by level). Keyboard focus is a 2px
   ring in the accent colour, not WebKit's blue.
 
+**Icons:**
+- GNOME's symbolic icons, at their own 16px, in place of Tine's: toolbar, sidebars, menus, dialogs,
+  Settings, references, queries, sheets, comments, date pickers, the PDF viewer and the audio player.
+- Also the symbols Tine adds inside notes: callouts, and links to PDFs, files, tweets and video
+  times. Emoji and arrows you type, and page icons you set, stay as they are.
+- Kept: logos (Tine, GitHub), and signs that are text, such as the › between breadcrumbs.
+- [`icons/map.json`](icons/map.json) lists every icon in Tine's source and what becomes of it. See
+  [Updating the icons](#updating-the-icons).
+
 **Toolbar:**
 - A flat header bar in the page's own colour, with no bottom line.
 - Window controls are GNOME's round 24px buttons, close only, with GTK's own close icon.
@@ -88,8 +98,7 @@ Also recommended:
 **Left sidebar**, laid out like Adwaita for Logseq's, which follows GNOME Files:
 - The graph picker is the sidebar header bar's title: flat, centred, bold, with GTK's `pan-down`
   arrow. It stays put while the sidebar scrolls, and lines up with the toolbar's buttons.
-- Files-style rows: 36px, 9px radius, 11pt regular, 20px icons at 70% opacity. The icon size was
-  measured against Files at the same scale.
+- Files-style rows: 36px, 9px radius, 11pt regular, 16px icons at 70% opacity.
 - Rows sit 12px in from the sidebar's edge. The scrollbar sits at the sidebar's right edge, as in
   the main view, with a gutter so it doesn't cover the rows, even when it widens on hover.
 - Journals and All pages first, then Open tabs, Favorites, Recent and Namespaces, with mixed-case
@@ -172,18 +181,33 @@ It prints the five accent tokens for both modes. Paste them into `theme.json` an
 package again: one with the same `id` and `version` replaces the installed copy. `global.css` has no
 accent colours of its own.
 
+## Updating the icons
+
+`global.css` ends with a generated part: the icons as masks for Tine's SVGs, and small fonts for the
+symbols Tine types as characters. After a Tine update:
+
+```bash
+scripts/icon-audit.py ~/path/to/tine   # what is new, changed or gone since icons/map.json
+scripts/icons.py                       # rewrite the generated part (needs fontTools)
+```
+
+An icon that Tine redraws shows as Tine's own until `map.json` knows it, never as a wrong one.
+
 ## How it was checked
 
 - `theme.json` passes Tine's own checker (`npm run theme:check -- <folder>` in a Tine clone).
 - Sizes were measured in screenshots against GNOME Files at the same scale: text width and height,
   icon height and row spacing.
+- Icons: `scripts/icon-audit.py` accounts for every icon in Tine's source, and each screen that Tine's
+  demo graph can show was searched for leftovers in WebKitGTK, in light, dark and at 800px.
 - Alignment was measured with element positions read in Tine's developer tools (Ctrl+Shift+J).
 
 ## License
 
-MIT, see [LICENSE](LICENSE). `global.css` embeds seven of GNOME's Adwaita symbolic icons, from
-adwaita-icon-theme 49.0 (LGPL-3.0-only or CC-BY-SA-3.0, GNOME Project), and
-[Tabler Icons](https://tabler.io/icons) (MIT); LICENSE lists each.
+MIT, see [LICENSE](LICENSE). `global.css` and `icons/` hold GNOME's symbolic icons, from
+adwaita-icon-theme 49.0 (LGPL-3.0-only or CC-BY-SA-3.0, GNOME Project) and GNOME's
+[icon-development-kit](https://gitlab.gnome.org/Teams/Design/icon-development-kit) (CC0); LICENSE
+lists each.
 
 GNOME is a trademark of the GNOME Foundation. This theme is designed for use with GNOME but is not
 affiliated with or endorsed by the GNOME Foundation or the GNOME Project.
