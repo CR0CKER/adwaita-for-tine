@@ -67,13 +67,17 @@ Also recommended:
 - Adwaita Sans for the interface and pages, Adwaita Mono for code.
 - Page titles and journal dates in Text Editor's softer grey. Headings teal, inline code violet,
   quote bars grey, as in GNOME Text Editor's Adwaita scheme.
+- Indent guides in one neutral grey (Tine 0.10 colours them by level). Keyboard focus is a 2px
+  ring in the accent colour, not WebKit's blue.
 
 **Toolbar:**
 - A flat header bar in the page's own colour, with no bottom line.
 - Window controls are GNOME's round 24px buttons, close only, with GTK's own close icon.
 - The workspace picker is a small outlined "W" at the toolbar's left end, drawn, coloured and spaced
   like the toolbar's other icons, whether the left sidebar is open or closed (the mobile drawer
-  keeps Tine's layout).
+  keeps Tine's layout). Once you customize the toolbar (Tine 0.10), it goes where you put it.
+- The ⋯ menu's button is GNOME's `view-more` icon. That menu, the workspace menus and the page and
+  block menus look like libadwaita's popover menus.
 - No light/dark switch in the toolbar or its narrow-window menu: GNOME apps follow the system
   style. Switch with `t t` or in Settings.
 - Tab titles at 11pt, the interface size (Tine uses 13px). Tab close buttons are libadwaita's flat
@@ -92,6 +96,9 @@ Also recommended:
   the yellow emoji, in the same column as the other icons.
 - Open tabs (shown with two or more tabs) get the Recent rows' page icon, and each row's ✕ is the
   tab strip's flat 24px close button.
+- Namespaces: rows like Recent's, with GTK's expander arrows, and the page icon on pages that have
+  nothing below them.
+- No ✕ beside the graph title (Tine 0.10): the toolbar's sidebar button closes the sidebar.
 - "+ New group" slides and fades in only while the pointer (or keyboard focus) is in Favorites;
   always shown on touch screens.
 - Only the page list scrolls: the graph title stays at the top, and New page stays at the bottom.
@@ -101,8 +108,10 @@ Also recommended:
   a light line.
 
 **Page:**
-- The favourite star sits right after the page title, with the hover options (⋯, Table) after it,
-  all level with the middle of the title's letters. A favourite's star is filled in the text colour,
+- The favourite star sits right after the page title, with Share and ⋯ after it, as flat 30px icon
+  buttons level with the middle of the title's letters. On journals they follow the carry buttons.
+- The Table button sits in the Linked References heading, the section it changes, and is hidden on
+  pages with no references. A favourite's star is filled in the text colour,
   not yellow.
 
 **Right sidebar:**
@@ -143,6 +152,9 @@ Also:
 - **The toolbar's workspace picker is partly an overlay.** With the left sidebar open, Tine draws
   the picker only in the sidebar, so the theme lifts that one onto the toolbar and keeps a fixed
   30px slot for it. It appears at its place as the sidebar starts sliding in.
+- **The heading above the references table is always English** ("Linked References"): Tine shows none
+  there, and CSS can't translate it. Moving the Table button there needs CSS anchor positioning; on
+  an older WebKitGTK it stays in the title row.
 - **The light/dark button is found by its tooltip** ("Toggle theme (t t)", and Tine's Chinese
   one); if Tine rewords it, the button comes back.
 - **Not ported from Adwaita for Logseq:** the merged headerbar, the ☰ app menu and the search button
@@ -167,7 +179,7 @@ accent colours of its own.
 
 ## License
 
-MIT, see [LICENSE](LICENSE). `global.css` embeds six of GNOME's Adwaita symbolic icons, from
+MIT, see [LICENSE](LICENSE). `global.css` embeds seven of GNOME's Adwaita symbolic icons, from
 adwaita-icon-theme 49.0 (LGPL-3.0-only or CC-BY-SA-3.0, GNOME Project), and
 [Tabler Icons](https://tabler.io/icons) (MIT); LICENSE lists each.
 

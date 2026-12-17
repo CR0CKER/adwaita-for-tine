@@ -12,7 +12,7 @@
    literal colours (scripts/accent.py), so it paints what the plugin paints.
 
    Unlike the theme package, this file applies whichever theme is selected; empty
-   it to go back. Selectors target Tine 0.9.0's markup. */
+   it to go back. Selectors target Tine 0.10.0-beta.2's markup and keep 0.9's. */
 
 /* ==========================================================================
    1. Tokens
@@ -35,6 +35,8 @@
   --adw-icon-chevron: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%209l6%206l6%20-6%22/%3E%3C/svg%3E");
   --adw-icon-files: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M15%203v4a1%201%200%200%200%201%201h4%22/%3E%3Cpath%20d%3D%22M18%2017h-7a2%202%200%200%201%20-2%20-2v-10a2%202%200%200%201%202%20-2h4l5%205v7a2%202%200%200%201%20-2%202z%22/%3E%3Cpath%20d%3D%22M16%2017v2a2%202%200%200%201%20-2%202h-7a2%202%200%200%201%20-2%20-2v-10a2%202%200%200%201%202%20-2h2%22/%3E%3C/svg%3E");
   --adw-icon-file: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M14%203v4a1%201%200%200%200%201%201h4%22/%3E%3Cpath%20d%3D%22M17%2021h-10a2%202%200%200%201%20-2%20-2v-14a2%202%200%200%201%202%20-2h7l5%205v11a2%202%200%200%201%20-2%202z%22/%3E%3C/svg%3E");
+  --adw-icon-view-list: url("data:image/svg+xml,%3Csvg%20height%3D%2216px%22%20viewBox%3D%220%200%2016%2016%22%20width%3D%2216px%22%20xmlns%3D%22http://www.w3.org/2000/svg%22%3E%20%20%20%20%3Cpath%20d%3D%22m%202%201%20c%20-0.554688%200%20-1%200.445312%20-1%201%20v%202%20c%200%200.554688%200.445312%201%201%201%20h%202%20c%200.554688%200%201%20-0.445312%201%20-1%20v%20-2%20c%200%20-0.554688%20-0.445312%20-1%20-1%20-1%20z%20m%205%201%20v%202%20h%208%20v%20-2%20z%20m%20-5%204.015625%20c%20-0.554688%200%20-1%200.445313%20-1%201%20v%201.980469%20c%200%200.550781%200.445312%201%201%201%20h%202%20c%200.554688%200%201%20-0.449219%201%20-1%20v%20-1.980469%20c%200%20-0.554687%20-0.445312%20-1%20-1%20-1%20z%20m%205%200.984375%20v%202%20h%208%20v%20-2%20z%20m%20-5%204%20c%20-0.554688%200%20-1%200.445312%20-1%201%20v%201.980469%20c%200%200.550781%200.445312%201%201%201%20h%202%20c%200.554688%200%201%20-0.449219%201%20-1%20v%20-1.980469%20c%200%20-0.554688%20-0.445312%20-1%20-1%20-1%20z%20m%205%200.984375%20v%202%20h%208%20v%20-2%20z%20m%200%200%22%20fill%3D%22%232e3436%22/%3E%3C/svg%3E");
+  --adw-icon-table: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http://www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M3%205a2%202%200%200%201%202%20-2h14a2%202%200%200%201%202%202v14a2%202%200%200%201%20-2%202h-14a2%202%200%200%201%20-2%20-2v-14z%22/%3E%3Cpath%20d%3D%22M3%2010h18%22/%3E%3Cpath%20d%3D%22M10%203v18%22/%3E%3C/svg%3E");
   --adw-icon-star: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M12%2017.75l-6.172%203.245l1.179%20-6.873l-5%20-4.867l6.9%20-1l3.086%20-6.253l3.086%206.253l6.9%201l-5%204.867l1.179%206.873z%22/%3E%3C/svg%3E");
 }
 
@@ -52,6 +54,7 @@ html[data-theme="dark"] {
   --adw-wc-fg: #ffffff;
   --adw-row-hover: rgba(255, 255, 255, 0.06);
   --adw-row-active: rgba(255, 255, 255, 0.12);
+  --adw-popover-bg: #36363a;
 }
 html[data-theme="light"] {
   --adw-sidebar-bg: #ebebed;
@@ -66,6 +69,7 @@ html[data-theme="light"] {
   --adw-wc-fg: rgba(0, 0, 6, 0.8);
   --adw-row-hover: rgba(0, 0, 6, 0.06);
   --adw-row-active: rgba(0, 0, 6, 0.12);
+  --adw-popover-bg: #ffffff;
 }
 
 /* ==========================================================================
@@ -88,6 +92,18 @@ html[data-theme="light"] {
 .inline-code { color: var(--adw-code-fg); }
 .md-quote { border-left-color: var(--adw-quote-border); }
 
+/* Indent guides in one neutral grey. Tine 0.10 tints each nesting level (blue
+   first); at 0% every level is the palette's --ls-guideline-color. */
+html[data-theme] { --guide-level-strength: 0%; }
+
+/* Keyboard focus as libadwaita draws it: 2px inside the edge, the accent at 50%,
+   in place of WebKit's blue ring. At zero specificity, so it only recolours
+   rings: wherever Tine draws its own or none, that stays. */
+:where(:focus-visible) {
+  outline: 2px solid color-mix(in srgb, var(--accent) 50%, transparent);
+  outline-offset: -2px;
+}
+
 /* ==========================================================================
    3. Toolbar: window controls and tabs
    ========================================================================== */
@@ -100,31 +116,34 @@ html[data-theme="light"] {
      so that one is lifted onto the toolbar (position: fixed, past the sidebar's
      width), shown compact, and the toolbar keeps an empty slot of its size.
      Tine sets --mobile-drawer-width on the sidebar, so the copy follows a
-     resize. The slot is fixed: the compact button's width is constant. */
-.app-container:not([data-mobile-drawer-mode="true"]) .topbar .workspace-switcher-compact { order: -2; }
-.app-container:not([data-mobile-drawer-mode="true"]):has(.workspace-sidebar-header .workspace-switcher) .topbar::before {
+     resize. The slot is fixed: the compact button's width is constant.
+   - Toolbar customized (Tine 0.10, Settings → Toolbar): Tine draws the button
+     itself, on the bar or as a row of the ⋯ menu, so nothing is lifted; see
+     the end of this group. */
+.app-container:not([data-mobile-drawer-mode="true"]) .topbar:not([data-toolbar-customized]) .workspace-switcher-compact { order: -2; }
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])):has(.workspace-sidebar-header .workspace-switcher) .topbar::before {
   content: "";
   order: -2;
   flex: 0 0 30px;
 }
-.app-container:not([data-mobile-drawer-mode="true"]) .workspace-sidebar-header {
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])) .workspace-sidebar-header {
   position: fixed;
   z-index: 50;
   top: calc((var(--ls-headbar-height) - 30px) / 2);
   left: calc(var(--mobile-drawer-width) + 14px);
   padding: 0;
 }
-.app-container:not([data-mobile-drawer-mode="true"]) .workspace-sidebar-header .workspace-switcher-name { display: none; }
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])) .workspace-sidebar-header .workspace-switcher-name { display: none; }
 /* Sized, spaced and coloured like the toolbar's icon buttons (Tine's .icon-btn
    around an 18px .nav-icon in --text-muted): a 30px square, no fill or outline,
    a soft background on hover. The toolbar's 8px gap less 6px gives the 2px the
    navigation buttons keep between themselves. The "W" badge is drawn like the
    sidebar icon's outlined rectangle: 15px, a 1.25px line, 2px corners, with a
    regular-weight letter; no ▾. */
-.app-container:not([data-mobile-drawer-mode="true"]) .topbar .workspace-switcher-compact { margin-right: -6px; }
-.app-container:not([data-mobile-drawer-mode="true"]):has(.workspace-sidebar-header .workspace-switcher) .topbar::before { margin-right: -6px; }
+.app-container:not([data-mobile-drawer-mode="true"]) .topbar:not([data-toolbar-customized]) .workspace-switcher-compact { margin-right: -6px; }
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])):has(.workspace-sidebar-header .workspace-switcher) .topbar::before { margin-right: -6px; }
 .topbar .workspace-switcher-btn,
-.app-container:not([data-mobile-drawer-mode="true"]) .workspace-sidebar-header .workspace-switcher-btn {
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])) .workspace-sidebar-header .workspace-switcher-btn {
   box-sizing: border-box;
   justify-content: center;
   width: 30px;
@@ -138,13 +157,13 @@ html[data-theme="light"] {
 }
 .topbar .workspace-switcher-btn:hover,
 .topbar .workspace-switcher-btn[aria-expanded="true"],
-.app-container:not([data-mobile-drawer-mode="true"]) .workspace-sidebar-header .workspace-switcher-btn:hover,
-.app-container:not([data-mobile-drawer-mode="true"]) .workspace-sidebar-header .workspace-switcher-btn[aria-expanded="true"] {
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])) .workspace-sidebar-header .workspace-switcher-btn:hover,
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])) .workspace-sidebar-header .workspace-switcher-btn[aria-expanded="true"] {
   background: var(--bg-tertiary);
   color: var(--text-muted);
 }
 .topbar .workspace-switcher-mark,
-.app-container:not([data-mobile-drawer-mode="true"]) .workspace-sidebar-header .workspace-switcher-mark {
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])) .workspace-sidebar-header .workspace-switcher-mark {
   box-sizing: border-box;
   width: 15px;
   height: 15px;
@@ -157,7 +176,60 @@ html[data-theme="light"] {
   line-height: 1;
 }
 .topbar .workspace-switcher-caret,
-.app-container:not([data-mobile-drawer-mode="true"]) .workspace-sidebar-header .workspace-switcher-caret { display: none; }
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])) .workspace-sidebar-header .workspace-switcher-caret { display: none; }
+/* Tine 0.10's toolbar button is an .icon-btn around the same badge. */
+.topbar .workspace-switcher-compact > .icon-btn {
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  color: var(--text-muted);
+}
+/* Customized toolbar: the sidebar's picker shows no button of its own, so a
+   button moved to the ⋯ menu is gone from the bar. Its menu must stay: the
+   ⋯ menu's Workspaces row opens that one, so it hangs under the ⋯ button. */
+.app-container:not([data-mobile-drawer-mode="true"]):has(.topbar[data-toolbar-customized]) .workspace-sidebar-header {
+  position: fixed;
+  z-index: 70;
+  top: calc(var(--ls-headbar-height) - 4px);
+  right: 12px;
+  padding: 0;
+}
+@supports (top: anchor(bottom)) {
+  .topbar-overflow-trigger { anchor-name: --adw-toolbar-menu; }
+  .app-container:not([data-mobile-drawer-mode="true"]):has(.topbar[data-toolbar-customized]) .workspace-sidebar-header {
+    position-anchor: --adw-toolbar-menu;
+    top: anchor(bottom);
+    right: anchor(right);
+  }
+}
+.app-container:not([data-mobile-drawer-mode="true"]):has(.topbar[data-toolbar-customized]) .workspace-sidebar-header .workspace-switcher-btn { display: none; }
+.app-container:not([data-mobile-drawer-mode="true"]):has(.topbar[data-toolbar-customized]) .workspace-sidebar-header .workspace-menu {
+  inset-inline: auto 0;
+  width: max-content;
+  min-width: 220px;
+}
+
+/* The ⋯ menu's button: GNOME's view-more-symbolic, sized and coloured like the
+   toolbar's other icons, instead of three typed dots. */
+.topbar-overflow-trigger {
+  position: relative;
+  box-sizing: border-box;
+  width: 30px;
+  height: 30px;
+  font-size: 0;
+  color: var(--text-muted);
+}
+.topbar-overflow-trigger::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: currentColor;
+  -webkit-mask: var(--adw-icon-view-more) center / 16px 16px no-repeat;
+  mask: var(--adw-icon-view-more) center / 16px 16px no-repeat;
+}
+.topbar-overflow-trigger[aria-expanded="true"] { background: var(--bg-tertiary); }
 
 /* No light/dark switch in the toolbar: GNOME apps follow the system style and
    keep any override in their preferences. Tine's button has no class of its
@@ -495,6 +567,61 @@ html[data-theme="light"] {
   opacity: 1;
 }
 
+/* Namespaces, expanded: rows like Recent's, in the same columns. Tine's own are
+   23px tall at 13px, and "Open the full view…" is wider than the sidebar, which
+   then scrolls sideways. The arrow is GTK's expander (pan-end closed, pan-down
+   open, 70% until hovered) in the icon column; a page with nothing below it
+   gets the page icon there. Tine's inline indent per level stays. */
+.nav-section > .nav-namespaces-open { width: calc(100% - 28px); margin-inline-start: 22px; }
+.nav-namespaces-open::before,
+.ns-tree .ns-node-toggle::before,
+.ns-tree .ns-node-spacer::before {
+  content: "";
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  background-color: currentColor;
+  opacity: 0.7;
+  -webkit-mask: var(--adw-icon-file) center / 20px 20px no-repeat;
+  mask: var(--adw-icon-file) center / 20px 20px no-repeat;
+}
+.nav-namespaces-open::before {
+  -webkit-mask: var(--adw-icon-view-list) center / 16px 16px no-repeat;
+  mask: var(--adw-icon-view-list) center / 16px 16px no-repeat;
+}
+.ns-tree .ns-node-row {
+  box-sizing: border-box;
+  min-height: 36px;
+  margin: 0 6px 2px;
+  gap: 8px;
+  border-radius: 9px;
+  font-size: 11pt;
+  color: var(--ls-primary-text-color);
+  transition: background-color .1s ease-out;
+}
+.ns-tree .ns-node-row:hover { background: var(--adw-row-hover); }
+.ns-tree .ns-node-toggle,
+.ns-tree .ns-node-spacer {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  width: 20px;
+  margin-inline: 8px 0;
+  color: inherit;
+}
+.ns-tree .ns-node-toggle > svg { display: none; }
+.ns-tree .ns-node-toggle::before {
+  -webkit-mask: var(--adw-icon-pan-down) center / 16px 16px no-repeat;
+  mask: var(--adw-icon-pan-down) center / 16px 16px no-repeat;
+}
+.ns-tree .ns-node-toggle.collapsed::before {
+  -webkit-mask-image: var(--adw-icon-pan-end);
+  mask-image: var(--adw-icon-pan-end);
+}
+.ns-tree .ns-node-toggle:hover::before { opacity: 1; }
+.ns-tree .ns-node-label,
+.ns-tree .ns-node-label:hover { padding: 0 8px 0 0; line-height: 36px; color: inherit; }
+
 /* Graph picker as the sidebar header bar's title, as Files shows "Files":
    flat, centred, bold 11pt, with GTK's pan-down-symbolic marking a title menu.
    - The band gets the toolbar's content height (48px less its 1px border), so
@@ -549,6 +676,12 @@ html[data-theme="light"] {
    Tine colours --text-muted. The mask above draws the arrow; the title's own
    colour keeps it as dark as the graph name. */
 .left-sidebar-inner > .sidebar-header .graph-switch-caret > svg { display: none; }
+/* Tine 0.10 adds a ✕ beside the graph picker; the toolbar's sidebar button
+   already closes the sidebar. The mobile drawer keeps it. Without it the row
+   shrinks to the title, which stays centred. */
+.app-container:not([data-mobile-drawer-mode="true"]) .sidebar-header .sidebar-close { display: none; }
+.left-sidebar-inner > .sidebar-header .sidebar-graph-row { max-width: 100%; min-width: 0; margin-top: 0; }
+.left-sidebar-inner > .sidebar-header .sidebar-graph-row .graph-switch { flex: 0 1 auto; }
 /* Its menu hangs from the band, inset like the rows. */
 .left-sidebar-inner > .sidebar-header .graph-switch .graph-switch-menu {
   top: calc(100% - 4px);
@@ -579,6 +712,95 @@ html[data-theme="light"] {
    stays filled, so favourited and not still differ at a glance. */
 .page-title-row .fav-star.active { color: var(--ls-primary-text-color); opacity: 0.7; }
 .page-title-row .fav-star.active:is(:hover, :focus-visible) { opacity: 1; }
+
+/* Star, Table, Share and ⋯ as one set of flat icon buttons, sized like the
+   toolbar's: 30px, no outline, a soft fill on hover. Tine mixes sizes and draws
+   Table as a small outlined text button; its tooltip still names it. */
+.page-title-actions { gap: 2px; margin-inline-start: -4px; }
+.page-title-actions > :is(.fav-star, .tag-table-toggle, .page-share-btn, .page-actions-trigger) {
+  position: relative;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--text-muted);
+}
+.page-title-actions > :is(.tag-table-toggle, .page-actions-trigger) { font-size: 0; }
+.page-title-actions > :is(.tag-table-toggle, .page-actions-trigger)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: currentColor;
+  -webkit-mask: var(--adw-icon-view-more) center / 16px 16px no-repeat;
+  mask: var(--adw-icon-view-more) center / 16px 16px no-repeat;
+}
+.page-title-actions > .tag-table-toggle::before {
+  -webkit-mask: var(--adw-icon-table) center / 18px 18px no-repeat;
+  mask: var(--adw-icon-table) center / 18px 18px no-repeat;
+}
+.page-title-actions > :is(.fav-star, .tag-table-toggle, .page-share-btn, .page-actions-trigger):is(:hover, :focus-visible),
+.page-title-actions > .page-actions-trigger[aria-expanded="true"] {
+  background: var(--adw-row-hover);
+  color: var(--ls-primary-text-color);
+}
+/* Table while the table is shown: GTK's checked toggle button. */
+.page-title-actions > .tag-table-toggle.active { background: var(--adw-row-active); color: var(--ls-primary-text-color); }
+.page-title-actions > :is(.fav-star, .tag-table-toggle, .page-share-btn, .page-actions-trigger):active { background: var(--adw-row-active); }
+/* The journal's carry buttons and the Guide's copy button, the group's text
+   buttons: filled, with no outline, like New page. A journal's group sits at the
+   row's end, so its star stays with the other icons, after these. */
+.page-title-row .page-title-actions > .page-carry-actions { order: 0; margin-inline-end: 6px; }
+.page-title-actions :is(.carry-btn, .guide-copy-btn) {
+  min-height: 30px;
+  border-color: transparent;
+  border-radius: 9px;
+  background: var(--adw-wc-fill);
+  color: var(--adw-wc-fg);
+}
+.page-title-actions :is(.carry-btn, .guide-copy-btn):hover { border-color: transparent; background: var(--adw-wc-hover); color: var(--adw-wc-fg); }
+.page-title-actions :is(.carry-btn, .guide-copy-btn):active { background: var(--adw-wc-active); }
+
+/* Table turns Linked References into a table, so its button sits in that
+   section's heading, after the filter, and stays visible there. It is hidden on
+   pages with no references. CSS can't move it, so it is anchored there; without
+   CSS anchors it stays in the title row. While the table is shown Tine removes
+   the section with its heading, so the table gets one, and starts at the page's
+   edge like the section did. */
+@supports (top: anchor(top)) {
+  .page:has(> .page-section .tag-table-toggle) { position: relative; anchor-scope: --adw-refs; }
+  .page > .linked-references > .references-header,
+  .page > .tag-page-table { anchor-name: --adw-refs; }
+  .page:has(> .page-section .tag-table-toggle) > .linked-references > .references-header { padding-inline-end: 34px; }
+  .page-title-row .page-title-actions > .tag-table-toggle.tag-table-toggle {
+    --reveal: 1;
+    position: absolute;
+    position-anchor: --adw-refs;
+    top: anchor(center);
+    right: anchor(right);
+    translate: 0 -50%;
+  }
+  .page:has(> .tag-page-table) .page-title-actions > .tag-table-toggle.tag-table-toggle { top: anchor(top); translate: none; }
+  .page:not(:has(> .linked-references, > .tag-page-table)) .tag-table-toggle.tag-table-toggle { display: none; }
+  .page > .tag-page-table { margin-block-start: 32px; margin-inline-start: 0; }
+  .page > .tag-page-table::before {
+    content: "Linked References";
+    position: sticky;
+    left: 0;
+    display: block;
+    width: max-content;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 30px;
+    color: var(--text-secondary);
+  }
+}
 
 /* ==========================================================================
    6. Right sidebar
@@ -731,7 +953,61 @@ html[data-theme="light"] {
 .settings-pane-head > .settings-maximize:active { background: var(--adw-row-active); }
 
 /* ==========================================================================
-   8. Motion
+   8. Menus
+   ========================================================================== */
+
+/* The toolbar's ⋯ menu, the workspace menus and the page and block menus as
+   libadwaita's popover.menu: the popover surface, 15px corners, 6px padding, a
+   faint dark edge, its shadow; 32px items with 9px corners; hover is 10% of the
+   text colour, press 19%. */
+.topbar-overflow-menu,
+.workspace-menu,
+.workspace-quick-menu,
+.ctx-menu,
+.ctx-submenu-menu {
+  padding: 6px;
+  border: 1px solid rgb(0 0 0 / 14%);
+  border-radius: 15px;
+  background: var(--adw-popover-bg);
+  background-clip: padding-box;
+  box-shadow: 0 1px 5px 1px rgb(0 0 0 / 9%), 0 2px 14px 3px rgb(0 0 0 / 5%);
+  color: var(--ls-primary-text-color);
+}
+/* As wide as its longest row; Tine's 174px wraps "Customize toolbar…". */
+.topbar-overflow-menu { width: max-content; }
+/* A submenu's first item level with the row that opens it. */
+.ctx-submenu-menu { top: -7px; }
+.topbar-overflow-menu button,
+.workspace-quick-row,
+.workspace-new-btn,
+.workspace-menu-name,
+.ctx-item {
+  box-sizing: border-box;
+  min-height: 32px;
+  padding: 4px 12px;
+  border-radius: 9px;
+  font: inherit;
+  font-size: 11pt;
+  line-height: 24px;
+  cursor: default;
+}
+.workspace-menu-row { border-radius: 9px; }
+.topbar-overflow-menu button:is(:hover, :focus-visible):not(:disabled),
+.workspace-quick-row:hover,
+.workspace-new-btn:hover,
+.workspace-menu-row:hover,
+.ctx-item:is(:hover, :focus-visible):not(.ctx-disabled) { outline: none; background: color-mix(in srgb, currentColor 10%, transparent); }
+.topbar-overflow-menu button:active:not(:disabled),
+.workspace-quick-row:active,
+.workspace-new-btn:active,
+.ctx-item:active:not(.ctx-disabled) { background: color-mix(in srgb, currentColor 19%, transparent); }
+.topbar-overflow-menu button:disabled { color: inherit; opacity: 0.5; }
+.topbar-overflow-sep,
+.topbar-overflow-settings-sep,
+.ctx-sep { margin: 6px 0; background: var(--ls-border-color); }
+
+/* ==========================================================================
+   9. Motion
    ========================================================================== */
 
 /* Sidebars slide in as libadwaita's split views do, pushing the content aside.
