@@ -696,6 +696,16 @@ html[data-theme] { --guide-level-strength: 0%; }
 .page-title-row .page-title-actions > * {
   translate: 0 calc(var(--tine-page-title-size, var(--ls-page-title-size)) * 0.09);
 }
+/* A long title wrapped and pushed the buttons onto a line of their own. Keep them
+   on the title's first line: right after a short title, beside the first line of
+   a long one, which wraps in the room left. Journals with carry-over buttons and
+   the phone layout keep Tine's wrapping. */
+.app-container:not([data-mobile-drawer-mode="true"]) .page-title-row:not(:has(.page-carry-actions)) { flex-wrap: nowrap; align-items: flex-start; }
+.app-container:not([data-mobile-drawer-mode="true"]) .page-title-row:not(:has(.page-carry-actions)) > .page-title-main > :is(.page-title, .page-title-input) { flex: 0 1 auto; min-width: 0; }
+.app-container:not([data-mobile-drawer-mode="true"]) .page-title-row:not(:has(.page-carry-actions)) > .page-title-actions {
+  flex: none;
+  margin-top: calc(8px + (1.5 * var(--tine-page-title-size, var(--ls-page-title-size)) - 30px) / 2);
+}
 /* A favourite's star in the text colour at 70%, like the sidebar's stars and
    page icons, instead of Tine's yellow (#f5c518); full strength on hover. It
    stays filled, so favourited and not still differ at a glance. */
