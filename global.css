@@ -65,7 +65,10 @@ html[data-theme="light"] {
 /* Sidebars meet the content with a dark shade, not a light line; the content-side
    headerbar is flat, the view's own colour with no bottom line (Files, Contacts). */
 .left-sidebar { background: var(--adw-sidebar-bg); border-right-color: var(--adw-sidebar-divider); }
-.right-sidebar { border-left-color: var(--adw-sidebar-divider); }
+/* The right sidebar has the page's colour, so libadwaita's edge for a sidebar on
+   a view (.sidebar border: the text colour at 15%) instead of the dark shade the
+   left sidebar keeps, which read as a groove between two equal surfaces. */
+.right-sidebar { border-left-color: color-mix(in srgb, currentColor 15%, transparent); }
 .topbar { border-bottom-color: transparent; }
 
 /* Page titles and journal dates: Text Editor's softer body-text grey. */
@@ -982,6 +985,9 @@ html[data-theme] { --guide-level-strength: 0%; }
 .workspace-quick-row:hover,
 .workspace-new-btn:hover,
 .workspace-menu-row:hover,
+/* "All graphs" is a <button> among <div> rows: it kept the browser's button
+   background and shrank to its label. */
+button.ctx-item { display: block; box-sizing: border-box; width: 100%; border: 0; background: transparent; line-height: inherit; text-align: start; }
 .ctx-item:is(:hover, :focus-visible):not(.ctx-disabled) { outline: none; background: color-mix(in srgb, currentColor 10%, transparent); }
 .topbar-overflow-menu button:active:not(:disabled),
 .workspace-quick-row:active,
@@ -1038,6 +1044,13 @@ html[data-theme] { --guide-level-strength: 0%; }
    the page's name lifts it by that much. */
 .date-chip { vertical-align: -2.5px; }
 .reference-group-disclosure { position: relative; top: -2px; display: inline-flex; align-items: center; justify-content: center; }
+
+/* A pinned parent row covers its block's children while they scroll, so it takes
+   the colour of the surface behind them: Tine paints it in the page colour,
+   which shows as a darker bar on a reference card or an embed. */
+.sticky-ancestor > button { background: var(--adw-sticky-bg, var(--bg-primary)); }
+.reference-group { --adw-sticky-bg: var(--bg-secondary); }
+.embed-block { --adw-sticky-bg: var(--tine-embed-bg, var(--bg-secondary)); }
 
 /* Strength, as in GNOME's apps (measured in Files): toolbar and dialog buttons in
    the full text colour; icons beside a label, and the controls on a page, at 70%;
