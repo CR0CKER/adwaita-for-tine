@@ -123,6 +123,11 @@ html[data-theme] { --guide-level-strength: 0%; }
   padding: 0;
 }
 .app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])) .workspace-sidebar-header .workspace-switcher-name { display: none; }
+/* Tine sizes its menus to the sidebar's row, here only the 30px button. */
+.app-container:not([data-mobile-drawer-mode="true"]):not(:has(.topbar[data-toolbar-customized])) .workspace-sidebar-header :is(.workspace-menu, .workspace-quick-menu) {
+  width: max-content;
+  min-width: 220px;
+}
 /* Sized, spaced and coloured like the toolbar's icon buttons (Tine's .icon-btn
    around a .nav-icon in the text colour): a 30px square, no fill or outline,
    a soft background on hover. The toolbar's 8px gap less 6px gives the 2px the
@@ -219,13 +224,6 @@ html[data-theme] { --guide-level-strength: 0%; }
   mask: var(--adw-icon-view-more) center / 16px 16px no-repeat;
 }
 .topbar-overflow-trigger[aria-expanded="true"] { background: var(--bg-tertiary); }
-
-/* No light/dark switch in the toolbar: GNOME apps follow the system style and
-   keep any override in their preferences. Tine's button has no class of its
-   own, so it is matched by its tooltip in each shipped locale; the narrow-window
-   overflow menu's entry has a stable data attribute. "t t" and Settings stay. */
-.topbar .topbar-optional-action:is([title="Toggle theme (t t)"], [title="切换主题（t t）"]),
-[data-topbar-overflow-action="theme"] { display: none; }
 
 /* Window controls: GNOME's round titlebar buttons (24px circles), close only, as
    in GNOME's default button layout ('appmenu:close'). GNOME puts no separator

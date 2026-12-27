@@ -92,8 +92,8 @@ Also recommended:
   keeps Tine's layout). Once you customize the toolbar (Tine 0.10), it goes where you put it.
 - The ⋯ menu's button is GNOME's `view-more` icon. That menu, the workspace menus and the page and
   block menus look like libadwaita's popover menus.
-- No light/dark switch in the toolbar or its narrow-window menu: GNOME apps follow the system
-  style. Switch with `t t` or in Settings.
+- The workspace picker and the light/dark switch show wherever Tine's own settings put them. To
+  hide them, turn off *Show Workspaces*, or move the switch to the ⋯ menu in Settings → Toolbar.
 - Tab titles at 11pt, the interface size (Tine uses 13px). Tab close buttons are libadwaita's flat
   24px circle, shown on the selected tab and on hover.
 
@@ -171,8 +171,6 @@ Also:
 - **The heading above the references table is always English** ("Linked References"): Tine shows none
   there, and CSS can't translate it. Moving the Table button there needs CSS anchor positioning; on
   an older WebKitGTK it stays in the title row.
-- **The light/dark button is found by its tooltip** ("Toggle theme (t t)", and Tine's Chinese
-  one); if Tine rewords it, the button comes back.
 - **Not ported from Adwaita for Logseq:** the merged headerbar, the ☰ app menu and the search button
   in the sidebar header. They would need markup Tine doesn't have.
 
