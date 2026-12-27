@@ -632,6 +632,23 @@ html[data-theme] { --guide-level-strength: 0%; }
   padding: 0 6px 0 7px;
   background: var(--adw-sidebar-bg);
 }
+/* Drag the window by this band. Tine makes only its own workspace row draggable,
+   which the theme lifts away and which is gone when workspaces are off. The
+   toolbar always is, and a press on its ::after counts as one on the toolbar, so
+   that reaches left over the band, short of the resize strip. The column around
+   the toolbar must not clip it (what's inside clips itself), and the graph
+   picker goes above it (the toolbar is at z-index 45). With the sidebar closed
+   it lies outside the window. */
+.app-container:not([data-mobile-drawer-mode="true"]) .main-container { overflow: visible; min-width: 0; }
+.app-container:not([data-mobile-drawer-mode="true"]) .topbar::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: calc(100% + var(--sidebar-resizer-width, 6px));
+  width: 100vw;
+  height: 100%;
+}
+.app-container:not([data-mobile-drawer-mode="true"]) .left-sidebar-inner > .sidebar-header > .sidebar-graph-row { position: relative; z-index: 46; }
 .left-sidebar-inner > .sidebar-header + .nav-contents { margin-top: 0; }
 .left-sidebar-inner > .sidebar-footer { order: 2; padding: 10px 12px 12px; }
 .left-sidebar-inner > .sidebar-header > .app-logo { display: none; }
