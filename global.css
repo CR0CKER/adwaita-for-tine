@@ -128,6 +128,13 @@ html[data-theme] { --guide-level-strength: 0%; }
   width: max-content;
   min-width: 220px;
 }
+/* Since Tine 0.10.0-beta.4 its menus are drawn at the end of the page's body and
+   take the width of the button that opens them, so the rule above misses them. */
+.workspace-menu.workspace-menu-wide,
+.workspace-quick-menu.workspace-menu-wide {
+  width: max-content;
+  min-width: max(220px, var(--anchor-width, 0px));
+}
 /* Sized, spaced and coloured like the toolbar's icon buttons (Tine's .icon-btn
    around a .nav-icon in the text colour): a 30px square, no fill or outline,
    a soft background on hover. The toolbar's 8px gap less 6px gives the 2px the
@@ -203,6 +210,14 @@ html[data-theme] { --guide-level-strength: 0%; }
   inset-inline: auto 0;
   width: max-content;
   min-width: 220px;
+}
+/* The same place since 0.10.0-beta.4, where the menu is outside the sidebar.
+   Tine sets `left` inline. */
+@supports (right: anchor(right)) {
+  body:has(.app-container:not([data-mobile-drawer-mode="true"]) .topbar[data-toolbar-customized]) .workspace-menu.workspace-menu-wide {
+    left: auto !important;
+    right: anchor(--adw-toolbar-menu right);
+  }
 }
 
 /* The ⋯ menu's button: GNOME's view-more-symbolic, sized and coloured like the
@@ -691,6 +706,17 @@ html[data-theme] { --guide-level-strength: 0%; }
   top: calc(100% - 4px);
   left: 6px;
   right: 6px;
+}
+/* Since Tine 0.10.0-beta.4 it is drawn at the end of the page's body, as wide as
+   the title, which is only the graph's name here. Tine sets `left` inline. */
+.floating-box.graph-switch-menu { width: max-content; min-width: var(--anchor-width, 0px); }
+@supports (left: anchor(left)) {
+  .left-sidebar { anchor-name: --adw-sidebar; }
+  .floating-box.graph-switch-menu {
+    left: calc(anchor(--adw-sidebar left) + 6px) !important;
+    width: calc(anchor-size(--adw-sidebar width) - 12px);
+    min-width: 0;
+  }
 }
 
 /* ==========================================================================
