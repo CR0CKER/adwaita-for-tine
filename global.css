@@ -71,6 +71,13 @@ html[data-theme="light"] {
 .right-sidebar { border-left-color: transparent; }
 .topbar { border-bottom-color: transparent; }
 
+/* Resizing a sidebar or a split pane shows only the resize pointer, as in GNOME
+   (Tine fills the edge with the accent). A split edge selected from the keyboard
+   keeps its highlight. */
+.sidebar-resizer:hover,
+.rs-resizer:hover,
+.pane-resizer:not(.pane-seam-selected):hover { background: transparent; }
+
 /* Page titles and journal dates: Text Editor's softer body-text grey. */
 .page-title { color: var(--adw-title-fg); }
 

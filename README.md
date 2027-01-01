@@ -119,6 +119,8 @@ Also recommended:
   to scroll to, as GNOME's sidebars draw it.
 - Flat buttons (New page), with no outlines. The sidebar meets the page with a dark shade instead of
   a light line.
+- No line on a sidebar's or split pane's edge while you point at it or drag it, only the resize
+  pointer.
 
 **Page:**
 - The favourite star sits right after the page title, with Share and ⋯ after it, as flat 30px icon
